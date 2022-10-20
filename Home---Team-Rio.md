@@ -1,7 +1,7 @@
 # Product Vision For Team Rio
 ## Vision Abstract
 
-As a user interested in technology space in Kenya, I should be able to use the application as a central source of information for all tech news and events happening within the African tech ecosystem. The SpaceYaTech tech events and blog application should provide users with the opportunity to discover tech events near them, create tech events, and read about recent tech events. 
+As a user interested in technology space in Africa, I should be able to use the application as a central source of information for all tech news within Africa and beyond its borders. The SpaceYaTech blog application should provide users with the opportunity to read news about happenings within the tech ecosystem. 
 ## Target Group
 Young people interested in reading tech news and attending tech events in Africa to keep in touch with what's happening in the tech space within Africa. 
 ## Concrete Product Vision
