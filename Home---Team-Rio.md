@@ -10,5 +10,5 @@ Young people interested in reading tech news and attending tech events in Africa
 **WHO**: want to find news and events about technology in Africa
 **THE**: Space Ya Tech IS A web application 
 **THAT**: gives a platform to young people to discover events and news in Africa
-**UNLIKE**: other existing products which already exist in the market
+**UNLIKE**: other existing products in the market
 **OUR PRODUCT**: is open source and developed by the community for the community addressing the pain points of the African tech ecosystem.
