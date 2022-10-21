@@ -22,8 +22,10 @@ repository (e.g., if you contribute a second change to The Team Rio Repository, 
 not need to repeat them, but if you contribute to
 [Team-Rio-Angular](https://github.com/SpaceyaTech/Team-Rio-Angular) you will need to
 repeat them for the second repository repository).**
+1. **Fork the repo on GitHub to your personal account.** Click the `Fork`
+   button on the Team-Rio page.
 
-1. **Clone the repository.** Click the green "<font color="green">Clone or download</font>" button <font color="blue">①</font>,
+2. **Clone the repository.** Click the green "<font color="green">Clone or download</font>" button <font color="blue">①</font>,
    and copy the url <font color="blue">②</font> and type
 
    <code>git clone <i>clone-url</i></code>
@@ -37,9 +39,6 @@ repeat them for the second repository repository).**
 
    *Note: It is important that you clone from the repo you are contributing
    to (like Team-Rio),* not *your fork of the repo.*
-
-2. **Fork the repo on GitHub to your personal account.** Click the `Fork`
-   button on the Team-Rio page.
 
   
 
