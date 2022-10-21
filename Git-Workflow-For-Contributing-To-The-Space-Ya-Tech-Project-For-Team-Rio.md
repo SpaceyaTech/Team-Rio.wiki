@@ -15,7 +15,7 @@ which is not listed, talk to you team lead so that arrangements can be made for 
 For this document, we will suppose that you want to contribute a new feature to The Team Rio Repository
 [Team-Rio](https://github.com/SpaceyaTech/Team-Rio).
 
-## Cloning and forking the repository
+## Forking and Cloning the repository
 
 **Note: The steps in this section only need to be performed once per
 repository (e.g., if you contribute a second change to The Team Rio Repository, you would
